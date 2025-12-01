@@ -1,0 +1,14 @@
+/Users/olena/Downloads/OOP1/obj/Debug/net10.0/OOP1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/olena/Downloads/OOP1/obj/Debug/net10.0/OOP1.AssemblyInfoInputs.cache
+/Users/olena/Downloads/OOP1/obj/Debug/net10.0/OOP1.AssemblyInfo.cs
+/Users/olena/Downloads/OOP1/obj/Debug/net10.0/OOP1.csproj.CoreCompileInputs.cache
+/Users/olena/Downloads/OOP1/bin/Debug/net10.0/OOP1
+/Users/olena/Downloads/OOP1/bin/Debug/net10.0/OOP1.deps.json
+/Users/olena/Downloads/OOP1/bin/Debug/net10.0/OOP1.runtimeconfig.json
+/Users/olena/Downloads/OOP1/bin/Debug/net10.0/OOP1.dll
+/Users/olena/Downloads/OOP1/bin/Debug/net10.0/OOP1.pdb
+/Users/olena/Downloads/OOP1/obj/Debug/net10.0/OOP1.dll
+/Users/olena/Downloads/OOP1/obj/Debug/net10.0/refint/OOP1.dll
+/Users/olena/Downloads/OOP1/obj/Debug/net10.0/OOP1.pdb
+/Users/olena/Downloads/OOP1/obj/Debug/net10.0/OOP1.genruntimeconfig.cache
+/Users/olena/Downloads/OOP1/obj/Debug/net10.0/ref/OOP1.dll
